@@ -1,0 +1,270 @@
+{
+    "result": {
+        "result": {
+            "__typename": "Community",
+            "is_member": false,
+            "name": "Generative AI",
+            "role": "NonMember",
+            "rest_id": "1601841656147345410",
+            "actions": {
+                "join_action_result": {
+                    "__typename": "CommunityJoinAction"
+                },
+                "id": "Q29tbXVuaXR5QWN0aW9uczoxNjAxODQxNjU2MTQ3MzQ1NDEw"
+            },
+            "description": "Share AI-generated creations, news, tips and more. Turn on community notifications for challenges, giveaways and spaces!",
+            "creator_results": {
+                "result": {
+                    "__typename": "User",
+                    "id": "VXNlcjozMTc4NzQyOTgz",
+                    "is_blue_verified": true,
+                    "legacy": {
+                        "screen_name": "chrisfirst"
+                    },
+                    "verification": {
+                        "verified": false
+                    }
+                },
+                "id": "VXNlclJlc3VsdHM6MzE3ODc0Mjk4Mw=="
+            },
+            "join_policy": "Open",
+            "created_at": 1670743786266,
+            "rules": [
+                {
+                    "rest_id": "1831180873569333471",
+                    "description": "Harassment, bullying, or toxic behavior won’t be tolerated.",
+                    "name": "Be kind and respectful.",
+                    "id": "Q29tbXVuaXR5UnVsZToxODMxMTgwODczNTY5MzMzNDcx"
+                },
+                {
+                    "rest_id": "1827026539604586560",
+                    "description": "Keep posts and discussions strictly relevant to generative AI.",
+                    "name": "Keep posts on topic.",
+                    "id": "Q29tbXVuaXR5UnVsZToxODI3MDI2NTM5NjA0NTg2NTYw"
+                },
+                {
+                    "rest_id": "1886151970488254843",
+                    "description": "Nudity, pornography, sexualized and risqué content is not allowed in this community. Keep the environment professional for all members.",
+                    "name": "NSFW",
+                    "id": "Q29tbXVuaXR5UnVsZToxODg2MTUxOTcwNDg4MjU0ODQz"
+                },
+                {
+                    "rest_id": "1831180730375754113",
+                    "description": "This is not the place for promoting/selling NFTs, cryptocurrencies, or similar projects.",
+                    "name": "NFTs/Crypto",
+                    "id": "Q29tbXVuaXR5UnVsZToxODMxMTgwNzMwMzc1NzU0MTEz"
+                },
+                {
+                    "rest_id": "1861079227627655239",
+                    "description": "Unsolicited advertisements, repetitive messages, irrelevant or off-topic content, scams and spam posting. “Good morning/good night” posts.",
+                    "name": "Spam",
+                    "id": "Q29tbXVuaXR5UnVsZToxODYxMDc5MjI3NjI3NjU1MjM5"
+                },
+                {
+                    "rest_id": "1878979537876500525",
+                    "description": "Please avoid posting multiple similar images within a short time span. Including reposting your own posts that were made in the Community with no added context.",
+                    "name": "Multiple Posts",
+                    "id": "Q29tbXVuaXR5UnVsZToxODc4OTc5NTM3ODc2NTAwNTI1"
+                },
+                {
+                    "rest_id": "1831891459567456524",
+                    "description": "Posting other people’s work without credit is not allowed.",
+                    "name": "Stealing Content",
+                    "id": "Q29tbXVuaXR5UnVsZToxODMxODkxNDU5NTY3NDU2NTI0"
+                },
+                {
+                    "rest_id": "1934375894476345387",
+                    "description": "No external links. Post your content directly to X to get the furthest reach. This is to protect users from malicious links.",
+                    "name": "External Links",
+                    "id": "Q29tbXVuaXR5UnVsZToxOTM0Mzc1ODk0NDc2MzQ1Mzg3"
+                },
+                {
+                    "rest_id": "1844100650658840677",
+                    "description": "No asking for likes, followers, reposts or comments. Questions like: “Is this AI or not?” “This if my first post…” “Rate this…”",
+                    "name": "Asking for Engagement",
+                    "id": "Q29tbXVuaXR5UnVsZToxODQ0MTAwNjUwNjU4ODQwNjc3"
+                },
+                {
+                    "rest_id": "1824163446029467978",
+                    "name": "English posts only.",
+                    "id": "Q29tbXVuaXR5UnVsZToxODI0MTYzNDQ2MDI5NDY3OTc4"
+                }
+            ],
+            "custom_banner_media": {
+                "media_info": {
+                    "__typename": "ApiImage",
+                    "color_info": {
+                        "palette": [
+                            {
+                                "rgb": {
+                                    "red": 62,
+                                    "green": 62,
+                                    "blue": 70
+                                },
+                                "percentage": 94.01
+                            },
+                            {
+                                "rgb": {
+                                    "red": 66,
+                                    "green": 74,
+                                    "blue": 87
+                                },
+                                "percentage": 2.33
+                            },
+                            {
+                                "rgb": {
+                                    "red": 116,
+                                    "green": 110,
+                                    "blue": 105
+                                },
+                                "percentage": 2.13
+                            },
+                            {
+                                "rgb": {
+                                    "red": 215,
+                                    "green": 212,
+                                    "blue": 192
+                                },
+                                "percentage": 1.39
+                            },
+                            {
+                                "rgb": {
+                                    "red": 115,
+                                    "green": 128,
+                                    "blue": 131
+                                },
+                                "percentage": 0.34
+                            }
+                        ]
+                    },
+                    "original_img_url": "https://pbs.twimg.com/community_banner_img/1952483136006172672/3p5RRDlk?format=jpg&name=orig",
+                    "original_img_width": 1500,
+                    "original_img_height": 600
+                },
+                "id": "QXBpTWVkaWE6DAATCgABGxidEUeWsAAAAA=="
+            },
+            "default_banner_media": {
+                "media_info": {
+                    "__typename": "ApiImage",
+                    "color_info": {
+                        "palette": [
+                            {
+                                "rgb": {
+                                    "red": 205,
+                                    "green": 127,
+                                    "blue": 229
+                                },
+                                "percentage": 69.53
+                            },
+                            {
+                                "rgb": {
+                                    "red": 141,
+                                    "green": 225,
+                                    "blue": 189
+                                },
+                                "percentage": 13.47
+                            },
+                            {
+                                "rgb": {
+                                    "red": 209,
+                                    "green": 153,
+                                    "blue": 237
+                                },
+                                "percentage": 6.08
+                            },
+                            {
+                                "rgb": {
+                                    "red": 180,
+                                    "green": 105,
+                                    "blue": 227
+                                },
+                                "percentage": 4.75
+                            },
+                            {
+                                "rgb": {
+                                    "red": 182,
+                                    "green": 208,
+                                    "blue": 216
+                                },
+                                "percentage": 3.23
+                            }
+                        ]
+                    },
+                    "original_img_url": "https://pbs.twimg.com/media/FECQBhUVIAAmMdc.jpg",
+                    "original_img_width": 1200,
+                    "original_img_height": 480
+                },
+                "id": "QXBpTWVkaWE6DAABCgABFECQBhUVIAAKAAITiFWq8lUQBAAA"
+            },
+            "members_facepile_results": [
+                {
+                    "result": {
+                        "__typename": "User",
+                        "legacy": {
+                            "profile_image_url_https": "https://pbs.twimg.com/profile_images/1844867135002079234/Kd4qr2L3_normal.jpg"
+                        },
+                        "id": "VXNlcjozMTc4NzQyOTgz"
+                    },
+                    "id": "VXNlclJlc3VsdHM6MzE3ODc0Mjk4Mw=="
+                },
+                {
+                    "result": {
+                        "__typename": "User",
+                        "legacy": {
+                            "profile_image_url_https": "https://pbs.twimg.com/profile_images/1915915840786206720/_gPKssBy_normal.jpg"
+                        },
+                        "id": "VXNlcjo1MDAzMDE0MTk="
+                    },
+                    "id": "VXNlclJlc3VsdHM6NTAwMzAxNDE5"
+                },
+                {
+                    "result": {
+                        "__typename": "User",
+                        "legacy": {
+                            "profile_image_url_https": "https://pbs.twimg.com/profile_images/1907724161838981120/RnpqtuQY_normal.jpg"
+                        },
+                        "id": "VXNlcjoxNzkyOTMwNTc1Mjk0MDMzOTIx"
+                    },
+                    "id": "VXNlclJlc3VsdHM6MTc5MjkzMDU3NTI5NDAzMzkyMQ=="
+                },
+                {
+                    "result": {
+                        "__typename": "User",
+                        "legacy": {
+                            "profile_image_url_https": "https://pbs.twimg.com/profile_images/1815204089216790528/rJc6C10E_normal.jpg"
+                        },
+                        "id": "VXNlcjo4MzA2MTk1NDYzNjA3Nzg3NTQ="
+                    },
+                    "id": "VXNlclJlc3VsdHM6ODMwNjE5NTQ2MzYwNzc4NzU0"
+                },
+                {
+                    "result": {
+                        "__typename": "User",
+                        "legacy": {
+                            "profile_image_url_https": "https://pbs.twimg.com/profile_images/1828465966361022464/LBdHQ8KN_normal.jpg"
+                        },
+                        "id": "VXNlcjoyNDg1ODAyNzI2"
+                    },
+                    "id": "VXNlclJlc3VsdHM6MjQ4NTgwMjcyNg=="
+                }
+            ],
+            "member_count": 215194,
+            "invites_result": {
+                "__typename": "CommunityInvitesUnavailable"
+            },
+            "join_requests_result": {
+                "__typename": "CommunityJoinRequestsUnavailable"
+            },
+            "primary_community_topic": {
+                "topic_name": "Artificial Intelligence"
+            },
+            "is_nsfw": false,
+            "trending_hashtags_slice": {
+                "__typename": "CommunityHashtagSlice",
+                "items": []
+            },
+            "id": "Q29tbXVuaXR5OjE2MDE4NDE2NTYxNDczNDU0MTA="
+        },
+        "id": "Q29tbXVuaXR5UmVzdWx0czoxNjAxODQxNjU2MTQ3MzQ1NDEw"
+    }
+}
